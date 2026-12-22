@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic>=2
+sqlalchemy>=2
+psycopg[binary]
+python-dotenv
+httpx
+numpy
+scipy
+pillow
+scikit-learn
+torch
+torchvision
+pytest
+tqdm
